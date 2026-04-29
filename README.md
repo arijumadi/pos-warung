@@ -111,7 +111,6 @@ DATABASE_URL="file:./dev.db"     # Lokal: SQLite
 DATABASE_URL="libsql://..."       # Production: Turso
 ```
 
-**Jangan commit `.env` ke GitHub!** (sudah di `.gitignore`)
 
 ---
 
